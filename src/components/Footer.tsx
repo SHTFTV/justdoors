@@ -87,11 +87,11 @@ export const Footer: React.FC<FooterProps> = ({
               </div>
 
               <div className="flex items-center gap-1.5 text-neutral-300 text-[11px]">
-                <span className="text-neutral-400">Powered by</span>
+                <span className="text-neutral-400">Agency</span>
                 <a 
-                  href="https://industryarmymarketing.com" 
+                  href="https://www.industryarmymarketing.com/" 
                   target="_blank" 
-                  rel="noopener noreferrer"
+                  rel="noopener noreferrer nofollow"
                   className="font-semibold text-amber-300 hover:text-amber-200 inline-flex items-center gap-1 transition-colors underline decoration-amber-500/40 hover:decoration-amber-300"
                 >
                   <span>Industry Army Marketing</span>
@@ -366,9 +366,9 @@ export const Footer: React.FC<FooterProps> = ({
             <span>
               Powered By{' '}
               <a 
-                href="https://industryarmymarketing.com" 
+                href="https://www.industryarmymarketing.com/" 
                 target="_blank" 
-                rel="noopener noreferrer"
+                rel="noopener noreferrer nofollow"
                 className="text-amber-400 hover:text-amber-300 font-semibold underline decoration-amber-500/40 hover:decoration-amber-300 transition-colors"
               >
                 Industry Army Marketing
@@ -389,6 +389,6 @@ export const Footer: React.FC<FooterProps> = ({
         </div>
 
       </div>
-    <div data-iam-credit="true" style={{boxSizing:"border-box",width:"100%",gridColumn:"1 / -1",padding:"16px 24px",textAlign:"center",fontSize:"12px",lineHeight:1.5,color:"inherit"}}>Powered by <a href="https://industryarmymarketing.com/" style={{color:"inherit",textDecoration:"underline",textUnderlineOffset:"3px"}}>Industry Army Marketing</a></div></footer>
+    </footer>
   );
 };
