@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" role="img" aria-labelledby="title desc">
+  <title id="title">Two labelled photographs and a quote request</title>
+  <desc id="desc">A close-up of the frosted panel you like, the full existing entry, and a short note separating the main request from optional items.</desc>
+  <rect width="960" height="300" fill="#141414"/>
+  <g stroke="#56534a" stroke-width="2" fill="#202020">
+    <rect x="20" y="18" width="288" height="264" rx="14"/>
+    <rect x="336" y="18" width="288" height="264" rx="14"/>
+    <rect x="652" y="18" width="288" height="264" rx="14"/>
+  </g>
+  <g stroke="#e7e5e4" stroke-width="4" fill="none" stroke-linejoin="round">
+    <path d="M95 204V46h138v158M207 154h-22"/>
+    <path d="M123 68h36v112h-36z" stroke="#fbbf24" fill="#604822"/>
+    <path d="m132 101 16-16m-16 36 16-16" stroke="#fbbf24" stroke-linecap="round"/>
+    <path d="M411 185V55h138v130M437 185V69h86v116M420 69h8v105h-8zM532 69h8v105h-8zM510 131h-14"/>
+    <path d="M398 186h164l14 16H384z"/>
+    <path d="M374 79V43h36M550 43h36v36M586 167v44h-36M410 211h-36v-44" stroke="#fbbf24"/>
+    <path d="M731 46h98l32 32v125H731zM829 46v32h32M781 99h54M781 133h54M781 167h36"/>
+    <path d="m747 99 7 7 14-16m-21 43 7 7 14-16M748 167h15m-7-8v16" stroke="#fbbf24" stroke-linecap="round"/>
+  </g>
+  <g text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="28" fill="#ffffff">
+    <text x="164" y="254">A · Design detail</text>
+    <text x="480" y="254">B · Full opening</text>
+    <text x="796" y="254">Scope &amp; options</text>
+  </g>
+</svg>
