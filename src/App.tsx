@@ -207,7 +207,7 @@ function AppContent() {
         {/* AEO indexing + share (Preferred Source, Pin, WhatsApp) */}
         <IndexingShareSection />
 
-      </main>
+      <aside style={{maxWidth:"68rem",margin:"24px auto",padding:"16px 24px",lineHeight:1.6,fontSize:"1rem"}}><strong>For contractors</strong> · Door installers can show the opening, hardware and finished fit in a single project profile. Browse <a href="https://www.industryarmymarketing.com/contractor-marketing/?ref_site=justdoors.co" rel="nofollow" className="iam-contractor-guide" style={{ textDecoration: "underline", textUnderlineOffset: "3px" }}>Industry Army Marketing’s contractor marketing directory</a> by trade and city.</aside></main>
 
       {/* Footer */}
       <Footer 
